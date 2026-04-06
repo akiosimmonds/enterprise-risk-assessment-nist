@@ -1,47 +1,54 @@
 # Enterprise Risk Assessment (NIST-Based)
 
 ## Overview
-This project presents a comprehensive enterprise security risk assessment and remediation plan aligned with NIST SP 800-53 Rev. 5, FISMA, and PCI DSS.
+This project presents a comprehensive enterprise security risk assessment and remediation strategy aligned with NIST SP 800-53 Rev. 5, FISMA, and PCI DSS frameworks.
+
+The assessment focuses on identifying control gaps, evaluating organizational risk exposure, and implementing structured remediation actions to strengthen overall security posture and regulatory compliance.
+
+---
 
 ## Objective
-To identify control gaps, evaluate risk exposure, and implement structured remediation strategies to improve security posture and regulatory compliance.
+- Identify security control deficiencies across enterprise systems  
+- Assess risk based on likelihood and impact  
+- Align remediation efforts with NIST control families  
+- Improve compliance with federal and industry security standards  
+
+---
 
 ## Key Risks Identified
-- Lack of least privilege enforcement (AC-6)
-- Absence of remediation tracking (CA-5)
-- No continuous monitoring strategy (CA-7)
-- Missing formal risk assessments (RA-3)
-- Lack of documented risk response procedures (RA-7)
+- Lack of least privilege enforcement (AC-6)  
+- Absence of remediation tracking (CA-5)  
+- Weak continuous monitoring capabilities (CA-7)  
+- Incomplete risk assessment processes (RA-3)  
+- Lack of defined risk response strategy (RA-7)  
 
-## Risk Impact
-These gaps increase exposure to:
-- Unauthorized access to sensitive data (PII)
-- Compliance violations and audit findings
-- Financial penalties and operational risk
+---
 
 ## Remediation Strategy
-- Implement role-based access control (RBAC)
-- Establish centralized POA&M tracking
-- Deploy continuous monitoring (SIEM, logging)
-- Conduct recurring risk assessments
-- Formalize risk response governance
+- Implement role-based access control (RBAC) and least privilege principles  
+- Establish Plans of Action and Milestones (POA&M) for tracking remediation  
+- Deploy continuous monitoring mechanisms and logging strategies  
+- Conduct formal risk assessments on a recurring basis  
+- Develop a structured risk response and mitigation framework  
 
-## Compliance Alignment
-- NIST SP 800-53 Rev. 5
-- NIST SP 800-30
-- FISMA
-- PCI DSS
+---
+
+## Frameworks & Standards
+- NIST SP 800-53 Rev. 5  
+- Federal Information Security Management Act (FISMA)  
+- Payment Card Industry Data Security Standard (PCI DSS)  
+
+---
 
 ## Skills Demonstrated
-- Risk assessment and analysis
-- NIST control mapping
-- Governance, Risk, and Compliance (GRC)
-- Security remediation planning
-- Regulatory alignment
+- Enterprise Risk Assessment & Analysis  
+- Governance, Risk, and Compliance (GRC)  
+- Security Control Evaluation (NIST 800-53)  
+- Risk Mitigation & Remediation Planning  
+- Regulatory Compliance Alignment  
+- Technical Documentation & Reporting
 
-## Artifact
-See the `docs` folder for the full report.
+---
 
-## Author
-Akio Simmonds  
-Senior Analyst | Cybersecurity | GRC
+  ## Project Context
+This project was developed to simulate a real-world enterprise security risk assessment scenario, demonstrating practical application of NIST-based frameworks in identifying and mitigating organizational risk.
